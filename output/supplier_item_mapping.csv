@@ -1,0 +1,412 @@
+supplier,supplier_code,description,item_no
+Patel Wholesale,PW1034,ShudhKhet Wheat Atta 1kg,1
+Patel Wholesale,PW1038,Besan Loose 1kg,2
+Patel Wholesale,PW1054,ShudhKhet Sunflower Oil 5L,3
+Patel Wholesale,PW1068,Desi Farm Red Chilli Powder 100g,4
+Patel Wholesale,PW1069,Desi Farm Red Chilli Powder 200g,5
+Patel Wholesale,PW1099,Ghar Ka Jaggery 500g,6
+Patel Wholesale,PW1135,Sona Fields Mango Drink 6 x 600ml,7
+Mumbai Traders,MT-63408,TUR DAL SONA FIELDS 1 KG,8
+Patel Wholesale,PW1003,Sona Fields Toor Dal 1kg,8
+Mumbai Traders,MT-68856,MOONG DAL SHUDHKHET 1 KG,9
+Patel Wholesale,PW1011,ShudhKhet Moong Dal 1kg,9
+Mumbai Traders,MT-73336,MOONG DAL RASOI PLUS 500 G,10
+Patel Wholesale,PW1012,Rasoi Plus Moong Dal 500g,10
+Mumbai Traders,MT-62769,MUNG DAL RASOI PLUS 1 KG,11
+Patel Wholesale,PW1013,Rasoi Plus Moong Dal 1kg,11
+Shree Agencies,00011,Rasoi Plus Moong Dal 1000gm,11
+Mumbai Traders,MT-71814,CHANA DAL SONA FIELDS 500 G,12
+Patel Wholesale,PW1014,Sona Fields Chana Dal 500g,12
+Shree Agencies,00012,Sona Fields Chana Dal 500gm,12
+Mumbai Traders,MT-36195,BASMATI CHAWAL GHAR KA 1 KG,13
+Mumbai Traders,MT-51147,BASMATI CHAWAL DESI FARM 1 KG,14
+Patel Wholesale,PW1017,Desi Farm Basmati Rice 1kg,14
+Mumbai Traders,MT-47474,BASMATI RICE DESI FARM 5 KG,15
+Patel Wholesale,PW1018,Desi Farm Basmati Rice 5kg,15
+Mumbai Traders,MT-45087,BASMATI RICE SHUDHKHET 5 KG,16
+Patel Wholesale,PW1019,ShudhKhet Basmati Rice 5kg,16
+Shree Agencies,00018,Shudh Khet Basmati Chawal 5000gm,16
+Mumbai Traders,MT-27071,SONA MASURI RICE SHUDHKHET 1 KG,17
+Patel Wholesale,PW1020,ShudhKhet Sona Masoori Rice 1kg,17
+Mumbai Traders,MT-18326,SONA MASOORI RICE SHUDHKHET 10 KG,18
+Mumbai Traders,MT-16347,WHOLE WHEAT FLOUR RASOI PLUS 5 KG,19
+Mumbai Traders,MT-77610,CHAKKI ATTA (Loose) 10 KG,20
+Patel Wholesale,PW1033,Wheat Atta Loose 10kg,20
+Mumbai Traders,MT-87798,SUGAR DESI FARM 1 KG,21
+Patel Wholesale,PW1043,Desi Farm Sugar 1kg,21
+Mumbai Traders,MT-47247,SHAKKAR DESI FARM 5 KG,22
+Patel Wholesale,PW1044,Desi Farm Sugar 5kg,22
+Mumbai Traders,MT-49399,FLATTENED RICE - loose 1 KG,23
+Mumbai Traders,MT-25868,SUNFLOWER OIL SONA FIELDS 1 LTR,24
+Patel Wholesale,PW1048,Sona Fields Sunflower Oil 1L,24
+Mumbai Traders,MT-10387,SUNFLOWER REFINED OIL RASOI PLUS 1 LTR,25
+Patel Wholesale,PW1050,Rasoi Plus Sunflower Oil 1L,25
+Mumbai Traders,MT-37155,SUNFLOWER REFINED OIL DESI FARM 1 LTR,26
+Patel Wholesale,PW1052,Desi Farm Sunflower Oil 1L,26
+Mumbai Traders,MT-48516,SUNFLOWER REFINED OIL SHUDHKHET 1 LTR,27
+Patel Wholesale,PW1053,ShudhKhet Sunflower Oil 1L,27
+Shree Agencies,00051,Shudh Khet Sunflower Refined Oil 1000ml,27
+Mumbai Traders,MT-31944,GROUNDNUT OIL GHAR KA 1 LTR,28
+Patel Wholesale,PW1055,Ghar Ka Groundnut Oil 1L,28
+Shree Agencies,00052,Ghar Ka Groundnut Oil 1000ml,28
+Mumbai Traders,MT-25151,PEANUT OIL SHUDHKHET 5 LTR,29
+Patel Wholesale,PW1059,ShudhKhet Groundnut Oil 5L,29
+Mumbai Traders,MT-94719,SARSON OIL RASOI PLUS 1 LTR,30
+Patel Wholesale,PW1060,Rasoi Plus Mustard Oil 1L,30
+Shree Agencies,00058,Rasoi Plus Sarson Oil 1000ml,30
+Mumbai Traders,MT-58194,TURMERIC POWDER - loose 100 G,31
+Patel Wholesale,PW1065,Turmeric Powder Loose 100g,31
+Mumbai Traders,MT-33990,TURMERIC POWDER Loose 200 G,32
+Patel Wholesale,PW1066,Turmeric Powder Loose 200g,32
+Mumbai Traders,MT-81233,LAL MIRCH POWDER SONA FIELDS 100 G,33
+Mumbai Traders,MT-48088,DHANIYA POWDER SONA FIELDS 500 G,34
+Patel Wholesale,PW1074,Sona Fields Coriander Powder 500g,34
+Shree Agencies,00070,Sona Fields Dhaniya Powder 500gm,34
+Mumbai Traders,MT-38650,TEA POWDER Loose 500 G,35
+Patel Wholesale,PW1081,Tea Powder Loose 500g,35
+Mumbai Traders,MT-46590,CHAI PATTI - loose 1 KG,36
+Patel Wholesale,PW1082,Tea Powder Loose 1kg,36
+Shree Agencies,00083,Chai Patti - loose 1000gm,36
+Mumbai Traders,MT-91028,TEA POWDER RASOI PLUS 1 KG,37
+Mumbai Traders,MT-64166,CHAI PATTI SHUDHKHET 250 G,38
+Patel Wholesale,PW1084,ShudhKhet Tea Powder 250g,38
+Mumbai Traders,MT-97360,TEA POWDER DESI FARM 1 KG,39
+Patel Wholesale,PW1088,Desi Farm Tea Powder 1kg,39
+Shree Agencies,00090,Desi Farm Tea Powder 1000gm,39
+Mumbai Traders,MT-59961,TEA POWDER GHAR KA 500 G,40
+Patel Wholesale,PW1089,Ghar Ka Tea Powder 500g,40
+Mumbai Traders,MT-12422,IODISED SALT GHAR KA 1 KG,41
+Patel Wholesale,PW1091,Ghar Ka Salt 1kg,41
+Shree Agencies,00093,Ghar Ka Salt 1000gm,41
+Mumbai Traders,MT-27869,IODISED SALT SHUDHKHET 1 KG,42
+Patel Wholesale,PW1092,ShudhKhet Salt 1kg,42
+Shree Agencies,00094,Shudh Khet Salt 1000gm,42
+Mumbai Traders,MT-95702,GUR DESI FARM 1 KG,43
+Patel Wholesale,PW1096,Desi Farm Jaggery 1kg,43
+Shree Agencies,00098,Desi Farm Gur 1000gm,43
+Mumbai Traders,MT-79476,MOONGPHALI RASOI PLUS 500 G,44
+Patel Wholesale,PW1107,Rasoi Plus Peanuts 500g,44
+Mumbai Traders,MT-56001,BUTTERMILK DESI FARM Pack of 6 (500 ML),45
+Patel Wholesale,PW1112,Desi Farm Buttermilk 6 x 500ml,45
+Shree Agencies,00114,Desi Farm Buttermilk 6x500ml,45
+Mumbai Traders,MT-92419,BUTTERMILK - loose 200 ML,46
+Patel Wholesale,PW1116,Buttermilk Loose 200ml,46
+Mumbai Traders,MT-83560,BUTTERMILK (Loose) Pack of 6 (500 ML),47
+Patel Wholesale,PW1119,Buttermilk Loose 6 x 500ml,47
+Shree Agencies,00121,Chaas Loose 6x500ml,47
+Mumbai Traders,MT-95143,BUTTERMILK RASOI PLUS 6 x 200 ML,48
+Patel Wholesale,PW1120,Rasoi Plus Buttermilk 6 x 200ml,48
+Mumbai Traders,MT-79629,CHAAS RASOI PLUS 500 ML,49
+Patel Wholesale,PW1121,Rasoi Plus Buttermilk 500ml,49
+Shree Agencies,00123,Rasoi Plus Buttermilk 500ml,49
+Mumbai Traders,MT-24552,BUTTERMILK RASOI PLUS 6x500 ML,50
+Patel Wholesale,PW1122,Rasoi Plus Buttermilk 6 x 500ml,50
+Shree Agencies,00124,Rasoi Plus Chaas 6x500ml,50
+Mumbai Traders,MT-18760,MANGO DRINK DESI FARM 200 ML,51
+Patel Wholesale,PW1123,Desi Farm Mango Drink 200ml,51
+Mumbai Traders,MT-80924,MANGO DRINK DESI FARM 6x200 ML,52
+Patel Wholesale,PW1124,Desi Farm Mango Drink 6 x 200ml,52
+Mumbai Traders,MT-63102,MANGO DRINK DESI FARM Pack of 12 (200 ML),53
+Patel Wholesale,PW1125,Desi Farm Mango Drink Pack of 12 (200ml),53
+Shree Agencies,00125,Desi Farm Mango Drink 12 x 200ml,53
+Mumbai Traders,MT-12235,MANGO DRINK SONA FIELDS 200 ML,54
+Patel Wholesale,PW1131,Sona Fields Mango Drink 200ml,54
+Mumbai Traders,MT-75881,MANGO DRINK SONA FIELDS 6x200 ML,55
+Patel Wholesale,PW1132,Sona Fields Mango Drink 6x200ml,55
+Shree Agencies,00132,Sona Fields Mango Drink 6x200ml,55
+Mumbai Traders,MT-22575,MANGO DRINK SONA FIELDS 1200 ML,56
+Patel Wholesale,PW1137,Sona Fields Mango Drink 1200ml,56
+Mumbai Traders,MT-41063,TUR DAL (Loose) 500 G,57
+Shree Agencies,00001,Toor Dal Loose 500gm,57
+Mumbai Traders,MT-41911,ARHAR DAL (Loose) 1 KG,58
+Patel Wholesale,PW1001,Toor Dal Loose 1kg,58
+Shree Agencies,00002,Tur Dal (Loose) 1000gm,58
+Patel Wholesale,PW1002,Sona Fields Toor Dal 500g,59
+Shree Agencies,00003,Sona Fields Toor Dal 500gm,59
+Mumbai Traders,MT-14928,TOOR DAL SHUDHKHET 500 G,60
+Patel Wholesale,PW1004,ShudhKhet Toor Dal 500g,60
+Shree Agencies,00004,Shudh Khet Tur Dal 500gm,60
+Mumbai Traders,MT-62737,TOOR DAL SHUDHKHET 1 KG,61
+Patel Wholesale,PW1005,ShudhKhet Toor Dal 1kg,61
+Shree Agencies,00005,Shudh Khet Arhar Dal 1000gm,61
+Mumbai Traders,MT-51141,TOOR DAL RASOI PLUS 500 G,62
+Patel Wholesale,PW1006,Rasoi Plus Toor Dal 500g,62
+Shree Agencies,00006,Rasoi Plus Arhar Dal 500gm,62
+Patel Wholesale,PW1007,Rasoi Plus Toor Dal 1kg,63
+Shree Agencies,00007,Rasoi Plus Tur Dal 1000gm,63
+Mumbai Traders,MT-19879,MOONG DAL - loose 500 G,64
+Patel Wholesale,PW1008,Moong Dal Loose 500g,64
+Shree Agencies,00008,Moong Dal - loose 500gm,64
+Mumbai Traders,MT-73771,MUNG DAL - loose 1 KG,65
+Patel Wholesale,PW1009,Moong Dal Loose 1kg,65
+Shree Agencies,00009,Mung Dal Loose 1000gm,65
+Mumbai Traders,MT-27398,MOONG DAL SHUDHKHET 500 G,66
+Patel Wholesale,PW1010,ShudhKhet Moong Dal 500g,66
+Shree Agencies,00010,Shudh Khet Mung Dal 500gm,66
+Patel Wholesale,PW1015,Sona Fields Chana Dal 1kg,67
+Shree Agencies,00013,Sona Fields Chana Dal 1000gm,67
+Shree Agencies,00014,Ghar Ka Chana Dal 500gm,68
+Mumbai Traders,MT-46153,CHANA DAL GHAR KA 1 KG,69
+Shree Agencies,00015,Ghar Ka Chana Dal 1000gm,69
+Patel Wholesale,PW1016,Ghar Ka Basmati Rice 5kg,70
+Shree Agencies,00016,Ghar Ka Basmati Rice 5000gm,70
+Mumbai Traders,MT-95912,BASMATI RICE SHUDHKHET 1 KG,71
+Shree Agencies,00017,Shudh Khet Basmati Rice 1000gm,71
+Mumbai Traders,MT-44418,SONA MASURI RICE SHUDHKHET 5 KG,72
+Patel Wholesale,PW1021,ShudhKhet Sona Masoori Rice 5kg,72
+Shree Agencies,00019,Shudh Khet Sona Masoori Rice 5000gm,72
+Mumbai Traders,MT-27054,SONA MASURI RICE RASOI PLUS 1 KG,73
+Patel Wholesale,PW1022,Rasoi Plus Sona Masoori Rice 1kg,73
+Shree Agencies,00020,Rasoi Plus Sona Masoori Rice 1000gm,73
+Mumbai Traders,MT-90216,SONA MASOORI RICE RASOI PLUS 5 KG,74
+Patel Wholesale,PW1023,Rasoi Plus Sona Masoori Rice 5kg,74
+Shree Agencies,00021,Rasoi Plus Sona Masuri Rice 5000gm,74
+Mumbai Traders,MT-57501,SONA MASOORI RICE RASOI PLUS 10 KG,75
+Patel Wholesale,PW1024,Rasoi Plus Sona Masoori Rice 10kg,75
+Shree Agencies,00022,Rasoi Plus Sona Masuri Rice 10000gm,75
+Mumbai Traders,MT-86601,SONA MASOORI RICE GHAR KA 1 KG,76
+Patel Wholesale,PW1025,Ghar Ka Sona Masoori Rice 1kg,76
+Shree Agencies,00023,Ghar Ka Sona Masoori Rice 1000gm,76
+Mumbai Traders,MT-79509,SONA MASOORI RICE GHAR KA 5 KG,77
+Patel Wholesale,PW1026,Ghar Ka Sona Masoori Rice 5kg,77
+Shree Agencies,00024,Ghar Ka Sona Masoori Rice 5000gm,77
+Mumbai Traders,MT-66958,SONA MASURI RICE GHAR KA 10 KG,78
+Patel Wholesale,PW1027,Ghar Ka Sona Masoori Rice 10kg,78
+Shree Agencies,00025,Ghar Ka Sona Masoori Rice 10000gm,78
+Mumbai Traders,MT-39922,CHAKKI ATTA RASOI PLUS 1 KG,79
+Patel Wholesale,PW1028,Rasoi Plus Wheat Atta 1kg,79
+Shree Agencies,00026,Rasoi Plus Whole Wheat Flour 1000gm,79
+Mumbai Traders,MT-74411,WHOLE WHEAT FLOUR RASOI PLUS 10 KG,80
+Patel Wholesale,PW1029,Rasoi Plus Wheat Atta 10kg,80
+Shree Agencies,00027,Rasoi Plus Chakki Atta 10000gm,80
+Mumbai Traders,MT-64979,WHOLE WHEAT FLOUR GHAR KA 1 KG,81
+Patel Wholesale,PW1030,Ghar Ka Wheat Atta 1kg,81
+Shree Agencies,00028,Ghar Ka Whole Wheat Flour 1000gm,81
+Mumbai Traders,MT-85627,WHEAT ATTA GHAR KA 10 KG,82
+Shree Agencies,00029,Ghar Ka Chakki Atta 10000gm,82
+Patel Wholesale,PW1031,Wheat Atta Loose 1kg,83
+Shree Agencies,00030,Chakki Atta Loose 1000gm,83
+Mumbai Traders,MT-38261,WHEAT ATTA Loose 5 KG,84
+Patel Wholesale,PW1032,Wheat Atta Loose 5kg,84
+Shree Agencies,00031,Wheat Atta - loose 5000gm,84
+Patel Wholesale,PW1035,ShudhKhet Wheat Atta 5kg,85
+Shree Agencies,00032,Shudh Khet Whole Wheat Flour 5000gm,85
+Mumbai Traders,MT-18135,WHOLE WHEAT FLOUR SHUDHKHET 10 KG,86
+Shree Agencies,00033,Shudh Khet Whole Wheat Flour 10000gm,86
+Mumbai Traders,MT-28720,BESAN DESI FARM 500 G,87
+Patel Wholesale,PW1036,Desi Farm Besan 500g,87
+Shree Agencies,00034,Desi Farm Besan 500gm,87
+Mumbai Traders,MT-32224,GRAM FLOUR DESI FARM 1 KG,88
+Patel Wholesale,PW1037,Desi Farm Besan 1kg,88
+Shree Agencies,00035,Desi Farm Gram Flour 1000gm,88
+Mumbai Traders,MT-36124,GRAM FLOUR Loose 500 G,89
+Shree Agencies,00036,Gram Flour - loose 500gm,89
+Mumbai Traders,MT-36080,GRAM FLOUR GHAR KA 500 G,90
+Patel Wholesale,PW1039,Ghar Ka Besan 500g,90
+Shree Agencies,00037,Ghar Ka Besan 500gm,90
+Mumbai Traders,MT-89342,BESAN GHAR KA 1 KG,91
+Patel Wholesale,PW1040,Ghar Ka Besan 1kg,91
+Shree Agencies,00038,Ghar Ka Besan 1000gm,91
+Mumbai Traders,MT-98857,SUGAR RASOI PLUS 1 KG,92
+Shree Agencies,00039,Rasoi Plus Sugar 1000gm,92
+Mumbai Traders,MT-75691,SHAKKAR RASOI PLUS 5 KG,93
+Patel Wholesale,PW1041,Rasoi Plus Sugar 5kg,93
+Shree Agencies,00040,Rasoi Plus Shakkar 5000gm,93
+Mumbai Traders,MT-68949,SUGAR SHUDHKHET 1 KG,94
+Shree Agencies,00041,Shudh Khet Shakkar 1000gm,94
+Patel Wholesale,PW1042,ShudhKhet Sugar 5kg,95
+Shree Agencies,00042,Shudh Khet Sugar 5000gm,95
+Mumbai Traders,MT-56644,FLATTENED RICE RASOI PLUS 500 G,96
+Shree Agencies,00043,Rasoi Plus Flattened Rice 500gm,96
+Patel Wholesale,PW1045,Rasoi Plus Poha 1kg,97
+Shree Agencies,00044,Rasoi Plus Poha 1000gm,97
+Mumbai Traders,MT-40724,POHA (Loose) 500 G,98
+Shree Agencies,00045,Poha Loose 500gm,98
+Patel Wholesale,PW1046,Desi Farm Poha 500g,99
+Shree Agencies,00046,Desi Farm Flattened Rice 500gm,99
+Mumbai Traders,MT-83658,POHA DESI FARM 1 KG,100
+Patel Wholesale,PW1047,Desi Farm Poha 1kg,100
+Shree Agencies,00047,Desi Farm Flattened Rice 1000gm,100
+Patel Wholesale,PW1049,Sona Fields Sunflower Oil 5L,101
+Shree Agencies,00048,Sona Fields Sunflower Oil 5000ml,101
+Patel Wholesale,PW1051,Rasoi Plus Sunflower Oil 5L,102
+Shree Agencies,00049,Rasoi Plus Sunflower Oil 5000ml,102
+Mumbai Traders,MT-82538,SUNFLOWER REFINED OIL DESI FARM 5 LTR,103
+Shree Agencies,00050,Desi Farm Sunflower Refined Oil 5000ml,103
+Patel Wholesale,PW1056,Ghar Ka Groundnut Oil 5L,104
+Shree Agencies,00053,Ghar Ka Peanut Oil 5000ml,104
+Mumbai Traders,MT-18216,PEANUT OIL SONA FIELDS 1 LTR,105
+Patel Wholesale,PW1057,Sona Fields Groundnut Oil 1L,105
+Shree Agencies,00054,Sona Fields Groundnut Oil 1000ml,105
+Mumbai Traders,MT-79306,GROUNDNUT OIL SONA FIELDS 5 LTR,106
+Patel Wholesale,PW1058,Sona Fields Groundnut Oil 5L,106
+Shree Agencies,00055,Sona Fields Groundnut Oil 5000ml,106
+Mumbai Traders,MT-89346,PEANUT OIL SHUDHKHET 1 LTR,107
+Shree Agencies,00056,Shudh Khet Peanut Oil 1000ml,107
+Mumbai Traders,MT-34101,SARSON OIL GHAR KA 1 LTR,108
+Shree Agencies,00057,Ghar Ka Mustard Oil 1000ml,108
+Mumbai Traders,MT-73530,MUSTARD OIL DESI FARM 1 LTR,109
+Shree Agencies,00059,Desi Farm Sarson Oil 1000ml,109
+Patel Wholesale,PW1061,Mustard Oil Loose 1L,110
+Shree Agencies,00060,Mustard Oil (Loose) 1000ml,110
+Mumbai Traders,MT-71340,HALDI POWDER SONA FIELDS 100 G,111
+Patel Wholesale,PW1062,Sona Fields Turmeric Powder 100g,111
+Shree Agencies,00061,Sona Fields Turmeric Powder 100gm,111
+Mumbai Traders,MT-90646,HALDI POWDER SONA FIELDS 200 G,112
+Patel Wholesale,PW1063,Sona Fields Turmeric Powder 200g,112
+Shree Agencies,00062,Sona Fields Haldi Powder 200gm,112
+Mumbai Traders,MT-98126,TURMERIC POWDER SONA FIELDS 500 G,113
+Patel Wholesale,PW1064,Sona Fields Turmeric Powder 500g,113
+Shree Agencies,00063,Sona Fields Turmeric Powder 500gm,113
+Mumbai Traders,MT-37055,HALDI POWDER Loose 500 G,114
+Patel Wholesale,PW1067,Turmeric Powder Loose 500g,114
+Shree Agencies,00064,Turmeric Powder - loose 500gm,114
+Shree Agencies,00065,Desi Farm Red Chilli Powder 500gm,115
+Mumbai Traders,MT-88261,LAL MIRCH POWDER SONA FIELDS 200 G,116
+Patel Wholesale,PW1070,Sona Fields Red Chilli Powder 200g,116
+Shree Agencies,00066,Sona Fields Red Chilli Powder 200gm,116
+Mumbai Traders,MT-59947,LAL MIRCH POWDER SONA FIELDS 500 G,117
+Patel Wholesale,PW1071,Sona Fields Red Chilli Powder 500g,117
+Shree Agencies,00067,Sona Fields Red Chilli Powder 500gm,117
+Mumbai Traders,MT-48787,CORIANDER POWDER SONA FIELDS 100 G,118
+Patel Wholesale,PW1072,Sona Fields Coriander Powder 100g,118
+Shree Agencies,00068,Sona Fields Coriander Powder 100gm,118
+Mumbai Traders,MT-56417,CORIANDER POWDER SONA FIELDS 200 G,119
+Patel Wholesale,PW1073,Sona Fields Coriander Powder 200g,119
+Shree Agencies,00069,Sona Fields Dhaniya Powder 200gm,119
+Shree Agencies,00071,Dhaniya Powder - loose 100gm,120
+Mumbai Traders,MT-24403,DHANIYA POWDER Loose 200 G,121
+Shree Agencies,00072,Dhaniya Powder (Loose) 200gm,121
+Patel Wholesale,PW1075,Coriander Powder Loose 500g,122
+Shree Agencies,00073,Coriander Powder Loose 500gm,122
+Mumbai Traders,MT-16605,GARAM MASALA GHAR KA 50 G,123
+Shree Agencies,00074,Ghar Ka Garam Masala 50gm,123
+Mumbai Traders,MT-97319,GARAM MASALA GHAR KA 100 G,124
+Patel Wholesale,PW1076,Ghar Ka Garam Masala 100g,124
+Shree Agencies,00075,Ghar Ka Garam Masala 100gm,124
+Shree Agencies,00076,Sona Fields Garam Masala 50gm,125
+Mumbai Traders,MT-66681,GARAM MASALA SONA FIELDS 100 G,126
+Shree Agencies,00077,Sona Fields Garam Masala 100gm,126
+Mumbai Traders,MT-42116,GARAM MASALA RASOI PLUS 50 G,127
+Patel Wholesale,PW1077,Rasoi Plus Garam Masala 50g,127
+Shree Agencies,00078,Rasoi Plus Garam Masala 50gm,127
+Mumbai Traders,MT-20960,GARAM MASALA RASOI PLUS 100 G,128
+Patel Wholesale,PW1078,Rasoi Plus Garam Masala 100g,128
+Shree Agencies,00079,Rasoi Plus Garam Masala 100gm,128
+Mumbai Traders,MT-12150,GARAM MASALA Loose 50 G,129
+Shree Agencies,00080,Garam Masala (Loose) 50gm,129
+Patel Wholesale,PW1079,Garam Masala Loose 100g,130
+Shree Agencies,00081,Garam Masala (Loose) 100gm,130
+Patel Wholesale,PW1080,Tea Powder Loose 250g,131
+Shree Agencies,00082,Chai Patti Loose 250gm,131
+Mumbai Traders,MT-75558,CHAI PATTI RASOI PLUS 250 G,132
+Shree Agencies,00084,Rasoi Plus Chai Patti 250gm,132
+Patel Wholesale,PW1083,Rasoi Plus Tea Powder 500g,133
+Shree Agencies,00085,Rasoi Plus Tea Powder 500gm,133
+Mumbai Traders,MT-31833,CHAI PATTI SHUDHKHET 500 G,134
+Patel Wholesale,PW1085,ShudhKhet Tea Powder 500g,134
+Shree Agencies,00086,Shudh Khet Chai Patti 500gm,134
+Patel Wholesale,PW1086,ShudhKhet Tea Powder 1kg,135
+Shree Agencies,00087,Shudh Khet Tea Powder 1000gm,135
+Mumbai Traders,MT-20056,CHAI PATTI DESI FARM 250 G,136
+Shree Agencies,00088,Desi Farm Tea Powder 250gm,136
+Mumbai Traders,MT-45508,TEA POWDER DESI FARM 500 G,137
+Patel Wholesale,PW1087,Desi Farm Tea Powder 500g,137
+Shree Agencies,00089,Desi Farm Chai Patti 500gm,137
+Shree Agencies,00091,Ghar Ka Tea Powder 250gm,138
+Patel Wholesale,PW1090,Ghar Ka Tea Powder 1kg,139
+Shree Agencies,00092,Ghar Ka Chai Patti 1000gm,139
+Patel Wholesale,PW1093,Salt Loose 1kg,140
+Shree Agencies,00095,Iodised Salt (Loose) 1000gm,140
+Patel Wholesale,PW1094,Rasoi Plus Salt 1kg,141
+Shree Agencies,00096,Rasoi Plus Salt 1000gm,141
+Mumbai Traders,MT-34222,GUR DESI FARM 500 G,142
+Patel Wholesale,PW1095,Desi Farm Jaggery 500g,142
+Shree Agencies,00097,Desi Farm Jaggery 500gm,142
+Mumbai Traders,MT-48506,JAGGERY SHUDHKHET 500 G,143
+Patel Wholesale,PW1097,ShudhKhet Jaggery 500g,143
+Shree Agencies,00099,Shudh Khet Gur 500gm,143
+Mumbai Traders,MT-62353,GUR SHUDHKHET 1 KG,144
+Patel Wholesale,PW1098,ShudhKhet Jaggery 1kg,144
+Shree Agencies,00100,Shudh Khet Gur 1000gm,144
+Mumbai Traders,MT-68112,JAGGERY GHAR KA 1 KG,145
+Patel Wholesale,PW1100,Ghar Ka Jaggery 1kg,145
+Shree Agencies,00101,Ghar Ka Jaggery 1000gm,145
+Mumbai Traders,MT-12296,JAGGERY - loose 500 G,146
+Patel Wholesale,PW1101,Jaggery Loose 500g,146
+Shree Agencies,00102,Jaggery Loose 500gm,146
+Mumbai Traders,MT-97166,JAGGERY (Loose) 1 KG,147
+Patel Wholesale,PW1102,Jaggery Loose 1kg,147
+Shree Agencies,00103,Jaggery - loose 1000gm,147
+Mumbai Traders,MT-40464,JAGGERY SONA FIELDS 500 G,148
+Patel Wholesale,PW1103,Sona Fields Jaggery 500g,148
+Shree Agencies,00104,Sona Fields Jaggery 500gm,148
+Mumbai Traders,MT-75607,JAGGERY SONA FIELDS 1 KG,149
+Patel Wholesale,PW1104,Sona Fields Jaggery 1kg,149
+Shree Agencies,00105,Sona Fields Gur 1000gm,149
+Mumbai Traders,MT-55318,PEANUTS SHUDHKHET 500 G,150
+Patel Wholesale,PW1105,ShudhKhet Peanuts 500g,150
+Shree Agencies,00106,Shudh Khet Moongphali 500gm,150
+Mumbai Traders,MT-23440,PEANUTS SHUDHKHET 1 KG,151
+Patel Wholesale,PW1106,ShudhKhet Peanuts 1kg,151
+Shree Agencies,00107,Shudh Khet Peanuts 1000gm,151
+Patel Wholesale,PW1108,Rasoi Plus Peanuts 1kg,152
+Shree Agencies,00108,Rasoi Plus Peanuts 1000gm,152
+Patel Wholesale,PW1109,Ghar Ka Peanuts 500g,153
+Shree Agencies,00109,Ghar Ka Moongphali 500gm,153
+Patel Wholesale,PW1110,Ghar Ka Peanuts 1kg,154
+Shree Agencies,00110,Ghar Ka Peanuts 1000gm,154
+Mumbai Traders,MT-31842,BUTTERMILK DESI FARM 200 ML,155
+Shree Agencies,00111,Desi Farm Buttermilk 200ml,155
+Mumbai Traders,MT-37795,CHAAS DESI FARM 6 x 200 ML,156
+Patel Wholesale,PW1111,Desi Farm Buttermilk 6x200ml,156
+Shree Agencies,00112,Desi Farm Chaas 6 x 200ml,156
+Mumbai Traders,MT-82315,CHAAS DESI FARM 500 ML,157
+Shree Agencies,00113,Desi Farm Buttermilk 500ml,157
+Mumbai Traders,MT-84295,CHAAS SONA FIELDS 200 ML,158
+Patel Wholesale,PW1113,Sona Fields Buttermilk 200ml,158
+Shree Agencies,00115,Sona Fields Buttermilk 200ml,158
+Mumbai Traders,MT-25319,CHAAS SONA FIELDS 6 x 200 ML,159
+Shree Agencies,00116,Sona Fields Buttermilk 6x200ml,159
+Mumbai Traders,MT-46142,CHAAS SONA FIELDS 500 ML,160
+Patel Wholesale,PW1114,Sona Fields Buttermilk 500ml,160
+Shree Agencies,00117,Sona Fields Chaas 500ml,160
+Mumbai Traders,MT-44354,CHAAS SONA FIELDS 6 x 500 ML,161
+Patel Wholesale,PW1115,Sona Fields Buttermilk 6x500ml,161
+Shree Agencies,00118,Sona Fields Buttermilk 6x500ml,161
+Patel Wholesale,PW1117,Buttermilk Loose 6 x 200ml,162
+Shree Agencies,00119,Buttermilk Loose 6x200ml,162
+Mumbai Traders,MT-33190,BUTTERMILK - loose 500 ML,163
+Patel Wholesale,PW1118,Buttermilk Loose 500ml,163
+Shree Agencies,00120,Chaas Loose 500ml,163
+Shree Agencies,00122,Rasoi Plus Buttermilk 200ml,164
+Mumbai Traders,MT-52309,MANGO DRINK DESI FARM 600 ML,165
+Patel Wholesale,PW1126,Desi Farm Mango Drink 600ml,165
+Shree Agencies,00126,Desi Farm Mango Drink 600ml,165
+Mumbai Traders,MT-38364,MANGO DRINK DESI FARM Pack of 6 (600 ML),166
+Shree Agencies,00127,Desi Farm Mango Drink Pack of 6 (600ml),166
+Mumbai Traders,MT-21560,MANGO DRINK DESI FARM Pack of 12 (600 ML),167
+Patel Wholesale,PW1127,Desi Farm Mango Drink 12x600ml,167
+Shree Agencies,00128,Desi Farm Mango Drink Pack of 12 (600ml),167
+Mumbai Traders,MT-67377,MANGO DRINK DESI FARM 1200 ML,168
+Patel Wholesale,PW1128,Desi Farm Mango Drink 1200ml,168
+Shree Agencies,00129,Desi Farm Mango Drink 1200ml,168
+Mumbai Traders,MT-74383,MANGO DRINK DESI FARM 6x1200 ML,169
+Patel Wholesale,PW1129,Desi Farm Mango Drink Pack of 6 (1200ml),169
+Shree Agencies,00130,Desi Farm Mango Drink Pack of 6 (1200ml),169
+Patel Wholesale,PW1130,Desi Farm Mango Drink 12 x 1200ml,170
+Shree Agencies,00131,Desi Farm Mango Drink 12x1200ml,170
+Mumbai Traders,MT-82386,MANGO DRINK SONA FIELDS Pack of 12 (200 ML),171
+Patel Wholesale,PW1133,Sona Fields Mango Drink 12 x 200ml,171
+Shree Agencies,00133,Sona Fields Mango Drink 12 x 200ml,171
+Mumbai Traders,MT-43974,MANGO DRINK SONA FIELDS 600 ML,172
+Patel Wholesale,PW1134,Sona Fields Mango Drink 600ml,172
+Shree Agencies,00134,Sona Fields Mango Drink 600ml,172
+Mumbai Traders,MT-92494,MANGO DRINK SONA FIELDS 12 x 600 ML,173
+Patel Wholesale,PW1136,Sona Fields Mango Drink 12 x 600ml,173
+Shree Agencies,00135,Sona Fields Mango Drink 12 x 600ml,173
+Mumbai Traders,MT-86346,MANGO DRINK SONA FIELDS 6 x 1200 ML,174
+Patel Wholesale,PW1138,Sona Fields Mango Drink 6x1200ml,174
+Shree Agencies,00136,Sona Fields Mango Drink 6x1200ml,174
+Mumbai Traders,MT-32572,MANGO DRINK SONA FIELDS 12x1200 ML,175
+Shree Agencies,00137,Sona Fields Mango Drink 12x1200ml,175
