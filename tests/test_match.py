@@ -22,8 +22,8 @@ def _df(names):
 
 def test_different_pack_sizes_not_matched():
     left, right = _df(["Rasoi Plus Tea Powder 500gm"]), _df(["TEA POWDER RASOI PLUS 1 KG"])
-    assert match_pairs(left, right, step=1) == [(0, 0)]       # the bug
-    assert match_pairs(left, right, step=3) == []             # the fix
+    assert match_pairs(left, right, step=1) == [(0, 0)]
+    assert match_pairs(left, right, step=3) == []
 
 
 def test_local_name_matched_with_dictionary():

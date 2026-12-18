@@ -1,9 +1,3 @@
-"""Match items across three supplier price lists, build one item list with a
-mapping table, and find the cheapest supplier per item.
-
-    python generate_price_lists.py
-    python run_merge.py
-"""
 from __future__ import annotations
 
 from itertools import combinations
@@ -77,7 +71,6 @@ def main() -> None:
     n_items = df.item_key.nunique()
     print(f"\nItem list: {len(df):,} supplier rows -> {n_items} items")
 
-    # one item list + mapping table + cheapest supplier
     df["pack"] = df.description.map(pack)
     first = df.sort_values("supplier").groupby("item_key").first()
     prices = df.pivot_table(index="item_key", columns="supplier", values="price_inr", aggfunc="min")
@@ -91,7 +84,6 @@ def main() -> None:
         items[["item_no"]], left_on="item_key", right_index=True).drop(columns="item_key")
     mapping.sort_values(["item_no", "supplier"]).to_csv(OUT / "supplier_item_mapping.csv", index=False)
 
-    # what does it save? items all three suppliers carry, one of each
     common = items[items.suppliers == 3]
     single = {s: common[s].sum() for s in SUPPLIERS}
     best_single = min(single, key=single.get)

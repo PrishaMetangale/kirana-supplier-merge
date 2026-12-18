@@ -1,18 +1,3 @@
-"""Generate price lists from three wholesale suppliers to one kirana store.
-
-Each supplier sells many of the same items but writes them its own way:
-  * own item codes (no shared barcode on loose and local items)
-  * names: "ShudhKhet Toor Dal 1kg" / "TOOR DAL SHUDHKHET 1 KG" / "Shudh Khet Tur Dal 1000g"
-  * units: kg vs g, L vs ml, multipacks "6 x 200ml" / "Pack of 6 (200 ml)"
-  * one supplier sends .xlsx, two send .csv
-
-The traps: the same item in different pack sizes (500g vs 1kg), multipacks
-vs singles, and branded vs loose versions of the same product.
-
-`item_id` in data/answer_key.csv is used only for scoring.
-
-    python generate_price_lists.py   -> data/
-"""
 from __future__ import annotations
 
 import random
@@ -24,7 +9,6 @@ SEED = 5
 OUT = Path(__file__).parent / "data"
 
 BRANDS = ["ShudhKhet", "Rasoi Plus", "Sona Fields", "Ghar Ka", "Desi Farm", "loose"]
-# product, unit, sizes, price per unit-of-base (Rs per kg or per L), alt spellings
 PRODUCTS = [
     ("Toor Dal", "g", [500, 1000], 160, ["Tur Dal", "Arhar Dal"]),
     ("Moong Dal", "g", [500, 1000], 140, ["Mung Dal"]),
@@ -96,7 +80,7 @@ def main() -> None:
     for sup, style, ext in [("Patel Wholesale", "a", "csv"), ("Mumbai Traders", "b", "csv"), ("Shree Agencies", "c", "xlsx")]:
         rows = []
         for it in items:
-            if rng.random() > 0.75:      # each supplier carries ~75% of items
+            if rng.random() > 0.75:
                 continue
             code = {"a": f"PW{len(rows) + 1001}", "b": f"MT-{rng.randint(10000, 99999)}", "c": f"{len(rows) + 1:05d}"}[style]
             rows.append({"supplier_code": code,
