@@ -34,7 +34,7 @@ def pack(desc: str) -> tuple[int, str, int] | None:
     return int(m.group(1)) * factor, unit, count
 
 
-def words(desc: str, use_names: bool = False) -> str:
+def words(desc, use_names=False):
     s = SIZE.sub(" ", desc.lower())
     s = COUNT.sub(" ", s)
     s = re.sub(r"[^a-z ]", " ", s)
@@ -45,7 +45,8 @@ def words(desc: str, use_names: bool = False) -> str:
     return s
 
 
-def match_pairs(left, right, step: int) -> list[tuple[int, int]]:
+# step 1 = just fuzzy, 2 = + pack size, 3 = + names dictionary
+def match_pairs(left, right, step):
     lk = [words(d, step >= 3) if step >= 2 else d.lower() for d in left.description]
     rk = [words(d, step >= 3) if step >= 2 else d.lower() for d in right.description]
     lp = [pack(d) for d in left.description]

@@ -9,7 +9,7 @@ A kirana store buys from 3 wholesalers and each one sends its own price list, wi
 
 There's no shared barcode for loose / local items so the only way to match is name, pack size and count. The lists are synthetic (`generate_price_lists.py`): 411 rows, 175 actual items, with an answer key.
 
-## Matching
+## matching
 
 Scored on the 316 true cross-supplier matches:
 
@@ -25,14 +25,14 @@ That still missed local names: `Ghar Ka Tea Powder 1kg` vs `Ghar Ka Chai Patti 1
 
 The 100% is a bit flattering. I built the dictionary by reading the misses from these same lists, so it covers every name here. A new supplier will have names it doesn't know, those items will show up as matched by only one supplier and the fix is adding a row to the csv.
 
-## Result
+## result
 
 - `output/item_list.csv` - 175 items, each supplier's price, cheapest supplier
 - `output/supplier_item_mapping.csv` - all 411 supplier codes -> item number
 
 For the 80 items all 3 suppliers carry, buying one of each from the cheapest single supplier (Mumbai Traders) costs ₹13,964. Buying each item from whoever is cheapest for it costs ₹13,266, about 5% less.
 
-## Run
+## run
 
 ```bash
 pip install -r requirements.txt
